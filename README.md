@@ -1,5 +1,7 @@
 #  Tutorial: Consumindo a API do IFSul (Autenticação e Dados)
 
+>## link para o video explicativo: https://youtu.be/DFxHZKlOqhE
+
 Este repositório foi criado com fins didáticos para demonstrar, da forma mais simples e direta possível, como uma aplicação externa se comunica com a API oficial do IFSul. 
 
 O foco aqui é o **código limpo e objetivo**: sem configurações complexas, apenas as requisições puras mostrando como gerar um token e buscar os dados de um usuário (como validar se é um professor ou aluno).
